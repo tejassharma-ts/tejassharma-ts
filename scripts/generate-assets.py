@@ -121,6 +121,6 @@ def link(name, label, color):
         f'<defs><style>@font-face{{font-family:\'CM\';src:url(data:font/woff2;base64,{FONT_B64}) format(\'woff2\')}}'
         f'text{{font-family:\'CM\',monospace;font-size:{SIZE}px}}</style></defs>{body}</svg>')
 
-link("link-portfolio", "tejassharma.in", YELLOW)
+link("link-portfolio", "tejassharma.art", YELLOW)
 link("link-mail", "mail", GREEN)
 print("ok")
